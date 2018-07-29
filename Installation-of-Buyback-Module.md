@@ -6,13 +6,13 @@ The EPS Buyback Module is for Fleet Mining Operations. This module requires the 
 
 3) In this field, you want to put the Sheet ID from your installation of the Corporate Management Module. This is found inside the address bar of your Corporate Management Module. 
 
-![](https://imgur.com/a/YDvBP2U)
+![https://imgur.com/a/YDvBP2U](https://imgur.com/a/YDvBP2U)
 
 4) Now in game, go to your reprocessing station of choice
 
 5) Select some ore and reprocess. We want the values presented on this screen.
 
-![](https://imgur.com/svCuvmk)
+![https://imgur.com/svCuvmk](https://imgur.com/svCuvmk)
 
 6) Copy the following numbers from your game: 
 a) Base Yield goes to cell `I11`
@@ -31,6 +31,6 @@ You want to paste all ore mined during the operation into the 'Paste Inventory' 
 
 This should go as such:
 
-![](https://imgur.com/a/LyqZnfC)
+![https://imgur.com/a/LyqZnfC](https://imgur.com/a/LyqZnfC)
 
 Remember to use Eve Time. 05:00, 11:00, 13:45 - etc. 
